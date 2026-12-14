@@ -31,7 +31,7 @@
     "@appwrite.io/pink-icons": "^0.26.0",
     "@sveltejs/adapter-node": "^6.0.0",
     "@tailwindcss/vite": "^4.3.3",
-    "appwrite": "^21.0.0",
+    "appwrite": "^29.0.0",
     "tailwindcss": "^4.1.3"
   }
 }
